@@ -1,0 +1,10 @@
+# Angular
+
+cassiAutonoleggioAngular/.angular/
+cassiAutonoleggioAngular/.vscode/
+cassiAutonoleggioAngular/node_modules/
+
+#Springboot
+
+cassiAutonoleggioSpringboot/.idea/
+cassiAutonoleggioSpringboot/target/

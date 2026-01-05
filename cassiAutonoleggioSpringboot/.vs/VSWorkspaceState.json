@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\main",
+    "\\src\\main\\java",
+    "\\src\\main\\java\\com",
+    "\\src\\main\\java\\com\\cassiAutonoleggio",
+    "\\src\\main\\java\\com\\cassiAutonoleggio\\dto",
+    "\\src\\main\\java\\com\\cassiAutonoleggio\\entity",
+    "\\src\\main\\java\\com\\cassiAutonoleggio\\services",
+    "\\src\\main\\java\\com\\cassiAutonoleggio\\services\\admin"
+  ],
+  "SelectedNode": "\\src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminServiceImpl.java",
+  "PreviewInSolutionExplorer": false
+}

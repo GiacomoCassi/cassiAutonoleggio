@@ -1,0 +1,24 @@
+<div style="background-color: #F8F8F8; min-height: 91vh;">
+    <div style="padding-top: 10px;"></div>
+    <div style="margin-top:10px;" class="child" *ngFor="let car of cars">
+        <div nz-row>
+            <div nz-col nzSpan="8">
+                <img class="profile" style="height: 130px; float: left; margin-right: 5%; width: 200px; border-radius: 10px;" [src]="car.processedImg" alt="profile" />
+        </div>
+        <div nz-col nzSpan="16">
+            <h2 style="cursor: pointer; color: #108ee9;">
+                {{car.brand}} - {{car.name}}</h2>
+            <p>{{car.description}}</p>
+            <hr>
+            <h5>Prezzo : <b>${{car.price}}</b> - Colore : <b>{{car.color}}</b> - Transmissione:
+                <b>{{car.transmission}}</b> - Carburante: <b>{{car.type}}</b> - Anno : <b>{{car.year | date: 'yyyy'}}</b>
+            </h5>
+            <hr>
+            <button style="margin-left: 10px;" nzSize="small" nz-button routerLink="/admin/car/{{car.id}}" nzType="primary" >Modifica</button>
+
+            <button style="margin-left: 10px;" nzSize="small" nz-button (click)="deleteCar(car.id)" nzType="primary" nzDanger >Elimina</button>
+
+        </div>
+    </div>
+</div>
+</div>

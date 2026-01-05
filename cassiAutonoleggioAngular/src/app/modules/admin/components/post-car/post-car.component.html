@@ -1,0 +1,98 @@
+<div style="margin-top: 50px">
+  <nz-spin [nzSpinning]="isSpinning" [nzSize]="'large'" nzTip="Working...">
+   <div class="parent">
+     <div class="child">
+       <div nz-row class="imgDiv">
+         <h2 style="margin-left: 230px">Aggiungi auto</h2>
+       </div>
+       <form nz-form [formGroup]="postCarForm">
+         <div nz-row>
+           <div nz-col [nzMd]="24" [nzSm]="24" [nzXs]="24">
+             <div class="profile-badge">
+               <label for="upload_profile_image" class="upload-label" *ngIf="selectedFile">
+                 <img class="profile" [src]="imagePreview" alt="profile" />
+               </label>
+               <input type="file" nz-button nzType="primary" id="upload_profile_image"
+                accept="image/*" (change)="onFileSelected($event)" />
+               <button nz-button nzShape="circle"></button>
+             </div>
+           </div>
+           <div nz-col nzSpan="24">
+             <nz-form-item>
+               <nz-form-control nzHasFeedback [nzXs]="24" nzErrorTip="This Input Is Required!">
+                 <nz-select nzShowSearch nzAllowClear nzPlaceHolder="Seleziona marca" formControlName="brand">
+                   <nz-option *ngFor="let brand of listOfBrands" nzLabel="{{ brand }}"
+                    nzValue="{{ brand }}"></nz-option>
+                 </nz-select>
+               </nz-form-control>
+            </nz-form-item>
+        </div>
+        <div nz-col nzSpan="24">
+            <nz-form-item>
+                <nz-form-control nzHasFeedback [nzXs]="24" nzErrorTip="This Input Is Required!">
+                    <input nz-input placeholder="Nome" formControlName="name"/>
+                </nz-form-control>
+            </nz-form-item>
+        </div>
+        <div nz-col nzSpan="24">
+            <nz-form-item>
+                <nz-form-control nzErrorTip="This Input Is Required!">
+                    <nz-select nzShowSearch nzAllowClear nzPlaceHolder="Seleziona carburante" formControlName="type">
+                        <nz-option *ngFor="let type of listOfType" nzLabel="{{ type }}" nzValue="{{ type }}"></nz-option>
+                    </nz-select>
+                </nz-form-control>
+            </nz-form-item>
+        </div>
+        <div nz-col nzSpan="24">
+            <nz-form-item>
+                <nz-form-control nzErrorTip="This Input Is Required!">
+                    <nz-select nzShowSearch nzAllowClear nzPlaceHolder="Seleziona transmissione" formControlName="transmission">
+                        <nz-option *ngFor="let transmission of listOfTransmission" nzLabel="{{ transmission }}"
+                            nzValue="{{ transmission }}"></nz-option>
+                    </nz-select>
+                </nz-form-control>
+            </nz-form-item>
+        </div>
+        <div nz-col nzSpan="24">
+            <nz-form-item>
+                <nz-form-control nzErrorTip="This Input Is Required!">
+                    <nz-select nzShowSearch nzAllowClear nzPlaceHolder="Seleziona colore" formControlName="color">
+                        <nz-option *ngFor="let color of listOfColor" nzLabel="{{ color }}" nzValue="{{ color }}"></nz-option>
+                    </nz-select>
+                </nz-form-control>
+            </nz-form-item>
+        </div>
+
+        <div nz-col nzSpan="24">
+            <nz-form-item>
+                <nz-form-control nzHasFeedback [nzXs]="24" nzErrorTip="This Input Is Required!">
+                    <nz-date-picker style="width: 100%"  nzMode="year" nzPlaceHolder="Anno" formControlName="year"></nz-date-picker>
+                </nz-form-control>
+            </nz-form-item>
+        </div>
+
+        <div nz-col nzSpan="24">
+            <nz-form-item>
+                <nz-form-control nzHasFeedback [nzXs]="24" nzErrorTip="This Input Is Required!">
+                    <input nz-input placeholder="Prezzo" formControlName="price">
+                </nz-form-control>
+            </nz-form-item>
+        </div>
+
+        <div nz-col nzSpan="24">
+            <nz-form-item>
+                <nz-form-control nzHasFeedback [nzXs]="24" nzErrorTip="This Input Is Required!">
+                    <textarea rows="1" nz-input placeholder="Descrizione" formControlName="description"></textarea>
+                </nz-form-control>
+            </nz-form-item>
+        </div>
+
+        <button nz-button class="login-form-button login-form-margin" [nzType]="'primary'" (click)="postCar()">
+            Aggiungi
+        </button>
+       </div>
+       </form>
+     </div>
+    </div>
+   </nz-spin>
+</div>

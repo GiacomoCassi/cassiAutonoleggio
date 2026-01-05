@@ -1,0 +1,39 @@
+<div *ngIf="!isAdminLoggedIn && !isCustomerLoggedIn">
+  <nz-header class="main-header" nz-row nzType="flex" class="custom-navbar">
+    <div class="navbar-title">
+        <a routerLink="/login">Autonoleggio Cassi</a>
+    </div>
+    <div>
+      <a nz-button nzType="link" routerLink="/register" routerLinkActive="active">Registrati</a>
+      <a nz-button nzType="link" routerLink="/login" routerLinkActive="active">Accedi</a>
+    </div>
+  </nz-header>
+</div>
+<div *ngIf="isAdminLoggedIn">
+  <nz-header class="main-header" nz-row nzType="flex" class="custom-navbar">
+    <div class="navbar-title">
+        <a routerLink="/login">Admin</a>
+    </div>
+    <div>
+      <a nz-button nzType="link" routerLink="/admin/dashboard" routerLinkActive="active">Dashbobard</a>
+      <a nz-button nzType="link" routerLink="/admin/car" routerLinkActive="active">Aggiungi auto</a>
+      <a nz-button nzType="link" routerLink="/admin/bookings" routerLinkActive="active">Noleggi</a>
+
+      <a nz-button nzType="link" (click)="logout()" routerLinkActive="active">Esci</a>
+    </div>
+  </nz-header>
+</div>
+
+<div *ngIf="isCustomerLoggedIn">
+  <nz-header class="main-header" nz-row nzType="flex" class="custom-navbar">
+    <div class="navbar-title">
+        <a routerLink="/login">Utente</a>
+    </div>
+    <div>
+      <a nz-button nzType="link" routerLink="/customer/dashboard" routerLinkActive="active">Dashbobard</a>
+      <a nz-button nzType="link" routerLink="/customer/my_bookings" routerLinkActive="active">I miei noleggi</a>
+      <a nz-button nzType="link" (click)="logout()" routerLinkActive="active">Esci</a>
+    </div>
+  </nz-header>
+</div>
+<router-outlet></router-outlet>

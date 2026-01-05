@@ -1,0 +1,241 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminServiceImpl.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminServiceImpl.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\dto\\CarDto.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\dto\\CarDto.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\entity\\Car.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\entity\\Car.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\repository\\BookACarRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\repository\\BookACarRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\repository\\UserRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\repository\\UserRepository.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\CassiAutonoleggioSpringbootApplication.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\CassiAutonoleggioSpringbootApplication.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthServiceImpl.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthServiceImpl.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthService.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthService.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminService.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminService.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\controller\\AdminController.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\controller\\AdminController.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\configuration\\SimpleCorsFilter.java||{3B902123-F8A7-4915-9F01-361F908088D0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\java\\com\\cassiAutonoleggio\\configuration\\SimpleCorsFilter.java||{3B902123-F8A7-4915-9F01-361F908088D0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\resources\\application.properties||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:src\\main\\resources\\application.properties||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\pom.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:pom.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CarDto.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\dto\\CarDto.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\dto\\CarDto.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\dto\\CarDto.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\dto\\CarDto.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:30:31.163Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Car.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\entity\\Car.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\entity\\Car.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\entity\\Car.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\entity\\Car.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:30:23.496Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BookACarRepository.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\repository\\BookACarRepository.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\repository\\BookACarRepository.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\repository\\BookACarRepository.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\repository\\BookACarRepository.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:30:08.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UserRepository.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\repository\\UserRepository.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\repository\\UserRepository.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\repository\\UserRepository.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\repository\\UserRepository.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:27:59.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AuthServiceImpl.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthServiceImpl.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthServiceImpl.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthServiceImpl.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthServiceImpl.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:27:29.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AuthService.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthService.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthService.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthService.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\services\\auth\\AuthService.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:27:26.67Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminServiceImpl.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminServiceImpl.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminServiceImpl.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminServiceImpl.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminServiceImpl.java",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAwwFkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:25:11.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AdminService.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminService.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminService.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminService.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\services\\admin\\AdminService.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:25:07.682Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AdminController.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\controller\\AdminController.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\controller\\AdminController.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\controller\\AdminController.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\controller\\AdminController.java",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAABQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:23:30.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CassiAutonoleggioSpringbootApplication.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\CassiAutonoleggioSpringbootApplication.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\CassiAutonoleggioSpringbootApplication.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\CassiAutonoleggioSpringbootApplication.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\CassiAutonoleggioSpringbootApplication.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:19:06.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SimpleCorsFilter.java",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\configuration\\SimpleCorsFilter.java",
+              "RelativeDocumentMoniker": "src\\main\\java\\com\\cassiAutonoleggio\\configuration\\SimpleCorsFilter.java",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\java\\com\\cassiAutonoleggio\\configuration\\SimpleCorsFilter.java",
+              "RelativeToolTip": "src\\main\\java\\com\\cassiAutonoleggio\\configuration\\SimpleCorsFilter.java",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001630|",
+              "WhenOpened": "2025-11-19T17:19:31.973Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "application.properties",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\resources\\application.properties",
+              "RelativeDocumentMoniker": "src\\main\\resources\\application.properties",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\src\\main\\resources\\application.properties",
+              "RelativeToolTip": "src\\main\\resources\\application.properties",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-19T17:19:14.498Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "pom.xml",
+              "DocumentMoniker": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\pom.xml",
+              "RelativeDocumentMoniker": "pom.xml",
+              "ToolTip": "C:\\Users\\ayrto\\Desktop\\PROGETTO (2)\\PROGETTO\\cassiAutonoleggioSpringboot\\pom.xml",
+              "RelativeToolTip": "pom.xml",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAwwDsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2025-11-19T17:18:36.29Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
